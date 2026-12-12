@@ -792,9 +792,9 @@ namespace HandBrakeWPF.ViewModels
                         }
                     }
 
-                    foreach (VideoTune tune in preset.Task.VideoTunes)
+                    foreach (VideoTune tune in this.Task.VideoTunes)
                     {
-                        if (!this.Task.VideoTunes.Contains(tune))
+                        if (!preset.Task.VideoTunes.Contains(tune))
                         {
                             return false;
                         }
